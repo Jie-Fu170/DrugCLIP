@@ -1,4 +1,5 @@
 **/__pycache__/
+.idea/
 
 # Large local data/model artifacts
 data/*.lmdb
