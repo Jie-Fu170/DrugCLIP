@@ -1,4 +1,11 @@
 **/__pycache__/
 
-# Ignore large LMDB data files
+# Large local data/model artifacts
 data/*.lmdb
+data/emb/
+data/emb_cache/
+checkpoints/*.pt
+savedir/
+tmp_save_dir/
+tsb_dir/
+test/
